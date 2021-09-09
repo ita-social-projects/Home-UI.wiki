@@ -8,6 +8,11 @@ All merges into `master` should be approved admin of repo.
 * task - name of a branch(optional), for small adjustments or tech debts
 * spike - name of a branch, for all investigations around the project
 
-**NOTE: spike can NOT be merge. This branch is only for investigation. If some change should be merged, spike should be transformed into feature or spike**
+**NOTE: spike can NOT be merged. This branch is only for investigation. If some change should be merged, spike should be transformed into feature or task**
 
+## Name convension
+* for branches - {type of branch}_{number of user story or bug etc.}/{short description or title}
+* for pull-requests: 
+  -- title - should contaions title of user story or bug etc. OR short description
+  -- description - should contains description or list of modification
 
