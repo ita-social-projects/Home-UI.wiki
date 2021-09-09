@@ -15,7 +15,7 @@ All merges into `master` should be approved admin of repo.
 _number of user story or bug etc. you could find in each issue near the title_
 * for pull-requests:  
   -- title - should contaions title of user story or bug etc. OR short description  
-  -- description - should contains description or list of modification
+  -- description - should contains description of chnages or list of modification
 
 ## Pull Requests
 When the work under a user story or bug etc. has finished, it should be presented as a pull request with direction into `develop` branch.  
