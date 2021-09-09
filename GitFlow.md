@@ -1,6 +1,6 @@
 ## Initial
 The default branch is `develop`. All other branches should fork from `develop`.
-All merges into `master` should be approved admin of repo.
+All merges into `master` should be approved by admin of repo.
 
 ## Branches
 * feature - name of a branch, for all new integration of functionality
