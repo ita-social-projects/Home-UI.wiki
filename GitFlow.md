@@ -11,7 +11,7 @@ All merges into `master` should be approved admin of repo.
 **NOTE: spike can NOT be merged. This branch is only for investigation. If some change should be merged, spike should be transformed into feature or task**
 
 ## Name convension
-* for branches - {type of branch}_{number of user story or bug etc.}/{short description or title}
+* for branches - {type of branch}_{number of user story or bug etc.}/{short description or title}  
 _number of user story or bug etc. you could find in each issue near the title_
 * for pull-requests:  
   -- title - should contaions title of user story or bug etc. OR short description  
