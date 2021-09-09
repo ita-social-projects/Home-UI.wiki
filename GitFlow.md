@@ -16,3 +16,10 @@ All merges into `master` should be approved admin of repo.
   -- title - should contaions title of user story or bug etc. OR short description  
   -- description - should contains description or list of modification
 
+## Pull Requests
+When the work under a user story or bug etc. has finished, it should be presented pull request with direction into `develop` branch.
+Pull request into `develop` branch only after TWO approves.
+Pull request into `master` branch only after TWO approves and approve from the admin of repo.
+
+**All branches after merge into `develop` should be deleted**
+
