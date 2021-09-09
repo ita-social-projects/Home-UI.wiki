@@ -12,7 +12,7 @@ All merges into `master` should be approved admin of repo.
 
 ## Name convension
 * for branches - {type of branch}_{number of user story or bug etc.}/{short description or title}
-* for pull-requests: 
-  -- title - should contaions title of user story or bug etc. OR short description
+* for pull-requests:  
+  -- title - should contaions title of user story or bug etc. OR short description  
   -- description - should contains description or list of modification
 
