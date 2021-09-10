@@ -18,6 +18,8 @@ _number of user story or bug etc. you could find in each issue near the title_
   -- description - should contains description of chnages or list of modification
 
 ## Pull Requests
+**Before create Pull Request - pull `develop` branch into your curent branch**
+
 When the work under a user story or bug etc. has finished, it should be presented as a pull request with direction into `develop` branch.  
 Pull request into `develop` branch can be merged only after TWO approves.  
 Pull request into `master` branch can be merged only after TWO approves and approved by the admin of repo.
