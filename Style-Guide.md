@@ -1,9 +1,9 @@
-### Code
+# Code
 Vue stylegiude: [Link](https://v3.vuejs.org/style-guide/)
 
-### Style
+# Style
 ## Selectors name
 
-# Bad
+### Bad
 
-# Good
+### Good
