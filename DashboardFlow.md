@@ -14,6 +14,7 @@ According to Scrum methodology, sprint has a fixed duration - 2 weeks.
 * `bug` - new adjust that focused on fix some functional logic to stable, normal work.
 * `UI` - user story, task, bug, etc that expected contribution into the project only from front-end team.
 * `BE` - user story, task, bug, etc that required contribution, support into the project from back-end team.
+* `dev only` - a task that focused on adjusting some configuration of the project (not impact feature).
 * `documentation` - some work around, but connected with the project like design, diagrams, presentations etc.
 * `spike` - some investigation around the project
 * `more info` - user story, task, bug, etc. that can't be finished or continued and required clarification from other members(s) of the project.
